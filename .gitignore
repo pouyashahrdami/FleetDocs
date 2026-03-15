@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.claude
+.env
+CLAUDE.md
+Fleet-docs/.docusaurus
+Fleet-docs/node_modules
+.docusaurus
+.docusaurus/client-modules.js
